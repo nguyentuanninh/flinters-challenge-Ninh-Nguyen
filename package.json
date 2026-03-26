@@ -1,0 +1,20 @@
+{
+  "name": "ad-aggregator",
+  "version": "1.0.0",
+  "description": "CLI tool to aggregate ad performance data from CSV",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.1.0",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  }
+}
